@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Création de vitraux sur mesure · Vitraux Liryc</title>
   <meta name="description" content="Création de vitraux sur mesure à Parthenay : vitrail au plomb, fusing et thermoformage pour portes, fenêtres, cloisons et pièces décoratives.">
+  <link rel="canonical" href="https://vitrauxliryc.fr/creation.html">
+  <meta property="og:url" content="https://vitrauxliryc.fr/creation.html">
   <meta name="theme-color" content="#12101f">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
@@ -12,18 +14,21 @@
   <meta property="og:title" content="Création de vitraux sur mesure · Vitraux Liryc">
   <meta property="og:description" content="Création de vitraux sur mesure à Parthenay : vitrail au plomb, fusing et thermoformage pour portes, fenêtres, cloisons et pièces décoratives.">
   <link rel="icon" href="assets/svg/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/sentient-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700,900&amp;display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>document.documentElement.classList.add('js')</script>
   <script src="assets/js/main.js" defer></script>
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
+  <script type="module" src="assets/js/verre3d.js"></script>
 </head>
 <body class="theme-bleu">
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 
 <header class="site-header">
   <nav class="nav" aria-label="Navigation principale">
-    <a class="brand" href="index.html"><img src="assets/svg/logo.svg" width="44" height="44" alt="">Vitraux Liryc</a>
+    <a class="brand" href="index.html"><img src="assets/svg/logo.svg" width="44" height="44" alt=""><span class="brand__word">Vitraux Liryc</span></a>
     <ul class="nav__links">
         <li><a class="nav-link nav-link--rose" href="restauration.html">Restauration</a></li>
         <li><a class="nav-link nav-link--bleu" href="creation.html" aria-current="page">Création</a></li>
@@ -94,7 +99,7 @@
   </div>
 </section>
 
-<section class="section section--pierre">
+<section class="section section--pierre ring3d-section verre3d-section">
   <div class="container">
     <div class="section-head section-head--stack">
       <div class="section-head__title reveal">
@@ -102,6 +107,29 @@
         <h2 class="h2">Le verre sous toutes ses formes</h2>
       </div>
     </div>
+    <div class="verre-split">
+    <div class="verre-split__media">
+      <div class="ring3d" data-ring3d role="img" aria-label="Carrousel de plaques de verre colorées">
+        <ul class="ring3d__stage" aria-hidden="true">
+          <li class="ring3d__item"><div class="glass glass--bleu tex--cathedrale"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+          <li class="ring3d__item"><div class="glass glass--rouge tex--martele"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+          <li class="ring3d__item"><div class="glass glass--jaune tex--bulle"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+          <li class="ring3d__item"><div class="glass glass--rose tex--strie"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+          <li class="ring3d__item"><div class="glass glass--bleu tex--opale"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+          <li class="ring3d__item"><div class="glass glass--rouge tex--cathedrale"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+          <li class="ring3d__item"><div class="glass glass--jaune tex--martele"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+          <li class="ring3d__item"><div class="glass glass--rose tex--cathedrale"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+          <li class="ring3d__item"><div class="glass glass--bleu tex--bulle"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+          <li class="ring3d__item"><div class="glass glass--rouge tex--opale"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+          <li class="ring3d__item"><div class="glass glass--jaune tex--strie"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+          <li class="ring3d__item"><div class="glass glass--rose tex--martele"><div class="glass__face"><span class="glass__sheen"></span></div></div></li>
+        </ul>
+      </div>
+      <div class="verre3d" hidden>
+        <div class="verre3d__canvas"></div>
+      </div>
+    </div>
+    <div class="verre-split__text">
     <ul class="tiles">
       <li class="tile reveal" style="--d:0">
         <span class="tile__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10a8 8 0 0 1 16 0v10z"/><path d="M12 2v18M4 13h16"/></svg></span>
@@ -119,6 +147,8 @@
         <p>Chauffé, le verre épouse la forme d’un moule : coupes, plats et éléments décoratifs en relief.</p>
       </li>
     </ul>
+    </div>
+    </div>
   </div>
 </section>
 
@@ -158,7 +188,7 @@
   <div class="container site-footer__inner">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="index.html"><img src="assets/svg/logo.svg" width="44" height="44" alt="">Vitraux Liryc</a>
+        <a class="brand" href="index.html"><img src="assets/svg/logo.svg" width="44" height="44" alt=""><span class="brand__word">Vitraux Liryc</span></a>
         <p>Cyril Deschamps, artisan vitrailliste. Restauration, création et protection de vitraux dans l’ancienne chapelle de l’hôpital de Parthenay.</p>
       </div>
       <nav class="footer-col" aria-label="Pied de page">

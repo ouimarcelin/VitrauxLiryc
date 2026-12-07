@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact · Vitraux Liryc, Parthenay</title>
   <meta name="description" content="Contactez Vitraux Liryc, atelier de vitrail à Parthenay : demande de devis de restauration, de protection ou projet de création.">
+  <link rel="canonical" href="https://vitrauxliryc.fr/contact.html">
+  <meta property="og:url" content="https://vitrauxliryc.fr/contact.html">
   <meta name="theme-color" content="#12101f">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
@@ -12,6 +14,7 @@
   <meta property="og:title" content="Contact · Vitraux Liryc, Parthenay">
   <meta property="og:description" content="Contactez Vitraux Liryc, atelier de vitrail à Parthenay : demande de devis de restauration, de protection ou projet de création.">
   <link rel="icon" href="assets/svg/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/sentient-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700,900&amp;display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
@@ -24,7 +27,7 @@
 
 <header class="site-header">
   <nav class="nav" aria-label="Navigation principale">
-    <a class="brand" href="index.html"><img src="assets/svg/logo.svg" width="44" height="44" alt="">Vitraux Liryc</a>
+    <a class="brand" href="index.html"><img src="assets/svg/logo.svg" width="44" height="44" alt=""><span class="brand__word">Vitraux Liryc</span></a>
     <ul class="nav__links">
         <li><a class="nav-link nav-link--rose" href="restauration.html">Restauration</a></li>
         <li><a class="nav-link nav-link--bleu" href="creation.html">Création</a></li>
@@ -92,7 +95,8 @@
       </div>
     </div>
 
-    <form class="form reveal" style="--d:1" name="contact" method="POST" action="merci.html" data-netlify="true" netlify-honeypot="bot-field">
+    <div class="form-col">
+    <form class="form reveal" style="--d:1" name="contact" method="POST" action="merci.html" data-netlify="true" netlify-honeypot="bot-field" inert aria-disabled="true">
       <h2 class="form__title">Votre demande</h2>
       <input type="hidden" name="form-name" value="contact">
       <p class="hidden-field"><label>Ne pas remplir : <input name="bot-field"></label></p>
@@ -125,9 +129,12 @@
         <label for="message">Message *</label>
         <textarea id="message" name="message" required placeholder="Décrivez votre projet : lieu, dimensions, état du vitrail, délais…"></textarea>
       </div>
-      <label class="check"><input type="checkbox" name="consentement" required> J’accepte que mes données soient utilisées pour répondre à ma demande, conformément aux <a href="mentions-legales.html#donnees">mentions légales</a>.</label>
-      <button class="btn btn--bleu" type="submit">Envoyer le message<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
     </form>
+
+    <div class="form-alt reveal" style="--d:1">
+      <a class="btn btn--bleu" href="mailto:contact@vitrauxliryc.fr?subject=Demande%20de%20contact%20%C2%B7%20site%20Vitraux%20Liryc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Écrire un e-mail à l’atelier</a>
+    </div>
+    </div>
   </div>
 </section>
 </main>
@@ -136,7 +143,7 @@
   <div class="container site-footer__inner">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="index.html"><img src="assets/svg/logo.svg" width="44" height="44" alt="">Vitraux Liryc</a>
+        <a class="brand" href="index.html"><img src="assets/svg/logo.svg" width="44" height="44" alt=""><span class="brand__word">Vitraux Liryc</span></a>
         <p>Cyril Deschamps, artisan vitrailliste. Restauration, création et protection de vitraux dans l’ancienne chapelle de l’hôpital de Parthenay.</p>
       </div>
       <nav class="footer-col" aria-label="Pied de page">
